@@ -434,6 +434,7 @@ footer{padding:clamp(40px,5vw,60px) var(--pad) 18px}
 @media (max-width:760px) and (max-height:800px){.calc{display:none}.hero .sub{margin-top:14px}.hero{height:calc(100svh - 76px);min-height:480px}.hero-copy{top:26px}}
 @media (max-width:760px) and (max-height:620px){.hero h1{font-size:30px}.hero .sub{font-size:16px;line-height:1.4;margin-top:10px}.eyebrow{margin-bottom:10px}.hero .proof{display:none}}
 @media (max-width:760px){#heroVid{height:118%;transform:translateY(-15%)}}
+.hero-media .kb{animation:none!important}
 @media (prefers-reduced-motion:reduce){.stitch{clip-path:none}}
 </style>
 
@@ -724,7 +725,7 @@ footer{padding:clamp(40px,5vw,60px) var(--pad) 18px}
 (()=>{
 const hv=document.getElementById('heroVid');const isM=matchMedia('(max-width:760px)').matches;hv.poster=isM?'img/hero9.jpg':'img/hero16.jpg';
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!RM){hv.loop=isM;hv.src=isM?'video/hero9.mp4':'video/hero16.mp4';hv.play&&hv.play().catch(()=>{})}
+if(!RM){hv.src=isM?'video/hero9.mp4':'video/hero16.mp4';hv.play&&hv.play().catch(()=>{})}
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const VIBER='+380677284439';
 

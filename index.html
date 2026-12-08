@@ -478,7 +478,7 @@ footer{padding:clamp(40px,5vw,60px) var(--pad) 18px}
 <section class="hero" id="top" aria-label="Етно-садиба Вишиванка">
   <div class="hero-frame" id="heroFrame">
     <div class="hero-media" id="heroMedia"><div class="kb">
-      <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero16.jpg" aria-label="Двір садиби вранці: зелений будинок, ворота і туман над горою"></video>
+      <video id="heroVid" autoplay muted loop playsinline preload="auto" poster="img/hero16.jpg" aria-label="Тераса садиби над Прутом, внизу шумить ріка"></video>
     </div></div>
     <div class="hero-copy" id="heroCopy">
       <p class="eyebrow rv" data-d="100">Біля скелі Слон · 10 хв до центру</p>
@@ -723,7 +723,7 @@ footer{padding:clamp(40px,5vw,60px) var(--pad) 18px}
 (()=>{
 const hv=document.getElementById('heroVid');const isM=matchMedia('(max-width:760px)').matches;hv.poster=isM?'img/hero9.jpg':'img/hero16.jpg';
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!RM){hv.src=isM?'video/hero9.mp4':'video/hero16.mp4';hv.play&&hv.play().catch(()=>{})}
+if(!RM){hv.loop=isM;hv.src=isM?'video/hero9.mp4':'video/hero16.mp4';hv.play&&hv.play().catch(()=>{})}
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const VIBER='+380677284439';
 
